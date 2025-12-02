@@ -1,0 +1,1619 @@
+[
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ACTIVOS_ASIGNADOSController",
+    "Method": "Actualizar_activo",
+    "RelativePath": "api/ACTIVOS_ASIGNADOS/Actualizar_activo_asignado",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_AM_ACTIVO",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_ACTIVOS_ASIGNADOS",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ACTIVOS_ASIGNADOSController",
+    "Method": "buscar_activos_asignado_por_ID",
+    "RelativePath": "api/ACTIVOS_ASIGNADOS/Buscar_activos_asignados_por_ID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id_activos_Asignado",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ACTIVOS_ASIGNADOS, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ACTIVOS_ASIGNADOSController",
+    "Method": "Filtrar_activos",
+    "RelativePath": "api/ACTIVOS_ASIGNADOS/Filtrar_activos_asignados",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id_persona",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ACTIVOS_ASIGNADOS, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ACTIVOS_ASIGNADOSController",
+    "Method": "Insertar_activo",
+    "RelativePath": "api/ACTIVOS_ASIGNADOS/Insertar_activo_asignado",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_AM_ACTIVO",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_ACTIVOS_ASIGNADOS",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ACTIVOS_ASIGNADOSController",
+    "Method": "Listar_activos",
+    "RelativePath": "api/ACTIVOS_ASIGNADOS/Listar_activos_asignados",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ACTIVOS_ASIGNADOS, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.CATALOGOController",
+    "Method": "Actualizar_catalogo",
+    "RelativePath": "api/CATALOGO/actualizar_catalogo",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_CATALOGO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.CATALOGOController",
+    "Method": "Buscar_catalogo_por_id",
+    "RelativePath": "api/CATALOGO/Buscar_catalogo_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_CATALOGO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.CATALOGOController",
+    "Method": "Filtrar_catalogo",
+    "RelativePath": "api/CATALOGO/Filtrar_catalogo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_CATALOGO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.CATALOGOController",
+    "Method": "Insertar_catalogo",
+    "RelativePath": "api/CATALOGO/insertar_catalogo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_CATALOGO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.CATALOGOController",
+    "Method": "Listar_catalogo",
+    "RelativePath": "api/CATALOGO/Listar_catalogo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_CATALOGO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ContactoController",
+    "Method": "Actualizar_Contacto",
+    "RelativePath": "api/Contacto/Actualizar_Contacto",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_Contacto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ContactoController",
+    "Method": "Buscar_contacto_por_id",
+    "RelativePath": "api/Contacto/Buscar_contacto_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id_contacto",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Contacto, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ContactoController",
+    "Method": "Filtrar_contacto",
+    "RelativePath": "api/Contacto/Filtrar_contacto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id_persona",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Contacto, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ContactoController",
+    "Method": "Insertar_Contacto",
+    "RelativePath": "api/Contacto/Insertar_Contacto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_Contacto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ContactoController",
+    "Method": "Listar_contacto",
+    "RelativePath": "api/Contacto/Listar_contacto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Contacto, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.CONTRATOController",
+    "Method": "Actualizar_contrato",
+    "RelativePath": "api/CONTRATO/Actualizar_contrato",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_CONTRATO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.CONTRATOController",
+    "Method": "BuscarContratoPorId",
+    "RelativePath": "api/CONTRATO/Buscar_contrato_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_CONTRATO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.CONTRATOController",
+    "Method": "Buscar_por_id_persona",
+    "RelativePath": "api/CONTRATO/Buscar_contrato_por_id_persona",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_CONTRATO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.CONTRATOController",
+    "Method": "Insertar_contrato",
+    "RelativePath": "api/CONTRATO/Insertar_contrato",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_CONTRATO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.CONTRATOController",
+    "Method": "Listar_contratos",
+    "RelativePath": "api/CONTRATO/Listar_contratos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_CONTRATO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DATOS_PERSONALESController",
+    "Method": "Actualizar_datos_personales",
+    "RelativePath": "api/DATOS_PERSONALES/actualizar_datos_personales",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_DATOS_PERSONALES",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DATOS_PERSONALESController",
+    "Method": "Buscar_por_id",
+    "RelativePath": "api/DATOS_PERSONALES/Buscar_datos_personales_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_DATOS_PERSONALES, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DATOS_PERSONALESController",
+    "Method": "Filtrar",
+    "RelativePath": "api/DATOS_PERSONALES/Filtrar_datos_personales",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_DATOS_PERSONALES, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DATOS_PERSONALESController",
+    "Method": "Insertar_datos_personales",
+    "RelativePath": "api/DATOS_PERSONALES/insertar_datos_personales",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_DATOS_PERSONALES",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DATOS_PERSONALESController",
+    "Method": "Listar_datos_personales",
+    "RelativePath": "api/DATOS_PERSONALES/Listar_datos_personales",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_DATOS_PERSONALES, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DepartamentoController",
+    "Method": "Actualizar_departamento",
+    "RelativePath": "api/Departamento/Actualizar_departamento",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_Departamento",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DepartamentoController",
+    "Method": "Buscar_departamento_por_id",
+    "RelativePath": "api/Departamento/Buscar_departamento_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Departamento, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DepartamentoController",
+    "Method": "Filtrar_departamento",
+    "RelativePath": "api/Departamento/Filtrar_departamento",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Departamento, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DepartamentoController",
+    "Method": "Insertar_departamento",
+    "RelativePath": "api/Departamento/Insertar_departamento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_Departamento",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DepartamentoController",
+    "Method": "Listar_departamento",
+    "RelativePath": "api/Departamento/Listar_departamento",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Departamento, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DireccionController",
+    "Method": "Actualizar_Direccion",
+    "RelativePath": "api/Direccion/Actualizar_Direccion",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_Direccion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DireccionController",
+    "Method": "Buscar_Direccion_por_id",
+    "RelativePath": "api/Direccion/Buscar_Direccion_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id_direccion",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Direccion, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DireccionController",
+    "Method": "Filtrar_Direccion",
+    "RelativePath": "api/Direccion/Filtrar_Direccion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id_persona",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Direccion, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DireccionController",
+    "Method": "Insertar_Direccion",
+    "RelativePath": "api/Direccion/Insertar_Direccion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_Direccion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.DireccionController",
+    "Method": "Listar_Direccion",
+    "RelativePath": "api/Direccion/Listar_Direccion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Direccion, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ENTREGA_ITEMController",
+    "Method": "BuscarItemPorId",
+    "RelativePath": "api/ENTREGA_ITEM/Buscar_item_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ENTREGA_ITEM, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ENTREGA_ITEMController",
+    "Method": "InsertarItem",
+    "RelativePath": "api/ENTREGA_ITEM/insertar_item",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_AM_ITEM",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_ENTREGA_ITEM",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ENTREGA_ITEMController",
+    "Method": "Listar_items",
+    "RelativePath": "api/ENTREGA_ITEM/Listar_items",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idEntrega",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ENTREGA_ITEM, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ENTREGaACTIVOController",
+    "Method": "Actualizar_entrega",
+    "RelativePath": "api/ENTREGaACTIVO/actualizar_entrega",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_AM_ENTREGA",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_ENTREGA_ACTIVO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ENTREGaACTIVOController",
+    "Method": "BuscarEntregaPorId",
+    "RelativePath": "api/ENTREGaACTIVO/Buscar_entrega_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ID_ENTREGA_ACTIVO",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ENTREGA_ACTIVO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ENTREGaACTIVOController",
+    "Method": "Filtrar_entregas",
+    "RelativePath": "api/ENTREGaACTIVO/Filtrar_entregas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fechaEntrega",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ENTREGA_ACTIVO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ENTREGaACTIVOController",
+    "Method": "Insertar_entrega",
+    "RelativePath": "api/ENTREGaACTIVO/Insertar_entrega",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_AM_ENTREGA",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_ENTREGA_ACTIVO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ENTREGaACTIVOController",
+    "Method": "Listar_entregas",
+    "RelativePath": "api/ENTREGaACTIVO/Listar_entregas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ENTREGA_ACTIVO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ESTADOSController",
+    "Method": "ACTUALIZAR_ESTADO",
+    "RelativePath": "api/ESTADOS/actualizarEstados",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_AM_ESTADO",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_ESTADOS",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ESTADOSController",
+    "Method": "BuscarEstadoPorId",
+    "RelativePath": "api/ESTADOS/Buscar_estado_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ESTADO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ESTADOSController",
+    "Method": "Filtrar_estado",
+    "RelativePath": "api/ESTADOS/Filtrar_estado",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "estado",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ESTADO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ESTADOSController",
+    "Method": "INSERATAR_ESTADO",
+    "RelativePath": "api/ESTADOS/insertarEstados",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_AM_ESATDO",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_ESTADOS",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.ESTADOSController",
+    "Method": "Listar_estado",
+    "RelativePath": "api/ESTADOS/Listar_estado",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_ESTADO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.GESTIONES_PERSONALESController",
+    "Method": "Actualizar",
+    "RelativePath": "api/GESTIONES_PERSONALES/Actualizar_gestion_personal",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_GESTIONES_PERSONALES",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.GESTIONES_PERSONALESController",
+    "Method": "BuscarPorId",
+    "RelativePath": "api/GESTIONES_PERSONALES/Buscar_gestion_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_GESTIONES_PERSONALES, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.GESTIONES_PERSONALESController",
+    "Method": "Filtrar",
+    "RelativePath": "api/GESTIONES_PERSONALES/Filtrar_gestiones_personales_por_persona",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPersona",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_GESTIONES_PERSONALES, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.GESTIONES_PERSONALESController",
+    "Method": "Insertar",
+    "RelativePath": "api/GESTIONES_PERSONALES/Insertar_gestion_personal",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_GESTIONES_PERSONALES",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.GESTIONES_PERSONALESController",
+    "Method": "Listar_gestiones_personales",
+    "RelativePath": "api/GESTIONES_PERSONALES/Listar_gestiones_personales",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_GESTIONES_PERSONALES, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.INVENTARIOController",
+    "Method": "Buscar_inventario_por_id",
+    "RelativePath": "api/INVENTARIO/Buscar_inventario_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id_inventario",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_INVENTARIO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.INVENTARIOController",
+    "Method": "Filtrar_inventario",
+    "RelativePath": "api/INVENTARIO/Filtrar_inventario_con_ID_producto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ID_Producto",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_INVENTARIO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.INVENTARIOController",
+    "Method": "Listar_inventario",
+    "RelativePath": "api/INVENTARIO/Listar_inventario",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_INVENTARIO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PRODUCTOController",
+    "Method": "Actualizar_producto",
+    "RelativePath": "api/PRODUCTO/Actualizar_producto",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_PRODUCTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PRODUCTOController",
+    "Method": "Buscar_producto_por_id",
+    "RelativePath": "api/PRODUCTO/Buscar_producto_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_PRODUCTO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PRODUCTOController",
+    "Method": "Filtrar_por_proveedor",
+    "RelativePath": "api/PRODUCTO/Filtrar_productos_por_proveedor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idProveedor",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_PRODUCTO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PRODUCTOController",
+    "Method": "Insertar_producto",
+    "RelativePath": "api/PRODUCTO/Insertar_producto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_PRODUCTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PRODUCTOController",
+    "Method": "Listar_productos",
+    "RelativePath": "api/PRODUCTO/Listar_productos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_PRODUCTO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PROVEEDORESController",
+    "Method": "Actualizar_proveedor",
+    "RelativePath": "api/PROVEEDORES/Actualizar_proveedor",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_PROVEEDORES",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PROVEEDORESController",
+    "Method": "Buscar_por_id",
+    "RelativePath": "api/PROVEEDORES/Buscar_proveedor_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_PROVEEDORES, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PROVEEDORESController",
+    "Method": "Filtrar_por_ruc",
+    "RelativePath": "api/PROVEEDORES/Filtrar_proveedores_por_ruc",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ruc",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_PROVEEDORES, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PROVEEDORESController",
+    "Method": "Insertar_proveedor",
+    "RelativePath": "api/PROVEEDORES/Insertar_proveedor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_PROVEEDORES",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PROVEEDORESController",
+    "Method": "Listar_proveedores",
+    "RelativePath": "api/PROVEEDORES/Listar_proveedores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_PROVEEDORES, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PuestoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/Puesto/Actualizar_Puesto",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_Puesto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PuestoController",
+    "Method": "Buscar_Puesto_Por_Id",
+    "RelativePath": "api/Puesto/Buscar_puesto_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Puesto, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PuestoController",
+    "Method": "Filtrar_puesto",
+    "RelativePath": "api/Puesto/Filtrar_Puesto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Puesto, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PuestoController",
+    "Method": "Insertar",
+    "RelativePath": "api/Puesto/Insertar_Puesto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_Puesto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.PuestoController",
+    "Method": "Listar_Puesto",
+    "RelativePath": "api/Puesto/Listar_Puesto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_ENTIDAD.CE_Puesto, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.TIPO_CATALOGOController",
+    "Method": "Actualizar_tipo_catalogo",
+    "RelativePath": "api/TIPO_CATALOGO/actualizar_tipo_catalogo",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_TIPO_CATALOGO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.TIPO_CATALOGOController",
+    "Method": "Buscar_tipo_catalogo_por_id",
+    "RelativePath": "api/TIPO_CATALOGO/Buscar_tipo_catalogo_por_id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_NEGOCIO.CE_TIPO_CATALOGO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.TIPO_CATALOGOController",
+    "Method": "Filtrar_tipo_catalogo",
+    "RelativePath": "api/TIPO_CATALOGO/Filtrar_tipo_catalogo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_NEGOCIO.CE_TIPO_CATALOGO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.TIPO_CATALOGOController",
+    "Method": "Insertar_tipo_catalogo",
+    "RelativePath": "api/TIPO_CATALOGO/insertar_tipo_catalogo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "modelo",
+        "Type": "API_Registro_de_empleados_MYPC.Apis_models.AM_TIPO_CATALOGO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.TIPO_CATALOGOController",
+    "Method": "Listar_tipo_catalogo",
+    "RelativePath": "api/TIPO_CATALOGO/Listar_tipo_catalogo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CAPA_NEGOCIO.CE_TIPO_CATALOGO, CAPA_ENTIDAD, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "API_Registro_de_empleados_MYPC.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[API_Registro_de_empleados_MYPC.WeatherForecast, API_Registro_de_empleados_MYPC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

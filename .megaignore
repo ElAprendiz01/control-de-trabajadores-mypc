@@ -1,0 +1,10 @@
+-:Thumbs.db
+-:desktop.ini
+-:~*
+-:.*
+-:*~.*
+-:*.crdownload
+-:*.sb-????????-??????
+-:*.tmp
+-p:DB/DB4.9/PAPELERA/SP_TBL PERMISOS.sql
+-p:DB/DB4.9/PAPELERA/SP_TBL ROLES Y PERMISOS.sql

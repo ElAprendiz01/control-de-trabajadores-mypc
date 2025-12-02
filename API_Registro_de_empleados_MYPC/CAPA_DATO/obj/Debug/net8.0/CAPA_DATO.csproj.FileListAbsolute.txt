@@ -1,0 +1,16 @@
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\bin\Debug\net8.0\CAPA_DATO.deps.json
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\bin\Debug\net8.0\CAPA_DATO.dll
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\bin\Debug\net8.0\CAPA_DATO.pdb
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\bin\Debug\net8.0\CAPA_ENTIDAD.dll
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\bin\Debug\net8.0\CAPA_ENTIDAD.pdb
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\CAPA_DATO.csproj.AssemblyReference.cache
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\CAPA_DATO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\CAPA_DATO.AssemblyInfoInputs.cache
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\CAPA_DATO.AssemblyInfo.cs
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\CAPA_DATO.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\CAPA_DATO.sourcelink.json
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\CAPA_DATO.csproj.Up2Date
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\CAPA_DATO.dll
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\refint\CAPA_DATO.dll
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\CAPA_DATO.pdb
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_DATO\obj\Debug\net8.0\ref\CAPA_DATO.dll

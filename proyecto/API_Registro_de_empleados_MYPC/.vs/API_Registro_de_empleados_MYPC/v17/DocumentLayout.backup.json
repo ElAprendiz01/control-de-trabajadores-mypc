@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\api_registro_de_empleados_mypc\\controllers\\activos_asignadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|solutionrelative:api_registro_de_empleados_mypc\\controllers\\activos_asignadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CB1315F-400D-451D-BF02-3E3797EB3BFA}|CAPA_DATO\\CAPA_DATO.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\capa_dato\\cd_activos_asignados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CB1315F-400D-451D-BF02-3E3797EB3BFA}|CAPA_DATO\\CAPA_DATO.csproj|solutionrelative:capa_dato\\cd_activos_asignados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B28D3701-D35E-48B4-BF33-B91C478AD21D}|CAPA_NEGOCIO\\CAPA_NEGOCIO.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\capa_negocio\\cn_activos_asignados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B28D3701-D35E-48B4-BF33-B91C478AD21D}|CAPA_NEGOCIO\\CAPA_NEGOCIO.csproj|solutionrelative:capa_negocio\\cn_activos_asignados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\api_registro_de_empleados_mypc\\apis_models\\am_activos_asignados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|solutionrelative:api_registro_de_empleados_mypc\\apis_models\\am_activos_asignados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B777B931-A427-48DF-9E95-93DDED9ED87C}|CAPA_ENTIDAD\\CAPA_ENTIDAD.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\capa_entidad\\ce_activos_asignados - copia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B777B931-A427-48DF-9E95-93DDED9ED87C}|CAPA_ENTIDAD\\CAPA_ENTIDAD.csproj|solutionrelative:capa_entidad\\ce_activos_asignados - copia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\api_registro_de_empleados_mypc\\controllers\\estadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|solutionrelative:api_registro_de_empleados_mypc\\controllers\\estadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B28D3701-D35E-48B4-BF33-B91C478AD21D}|CAPA_NEGOCIO\\CAPA_NEGOCIO.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\capa_negocio\\cn_estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B28D3701-D35E-48B4-BF33-B91C478AD21D}|CAPA_NEGOCIO\\CAPA_NEGOCIO.csproj|solutionrelative:capa_negocio\\cn_estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CB1315F-400D-451D-BF02-3E3797EB3BFA}|CAPA_DATO\\CAPA_DATO.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\capa_dato\\cd_entrega_item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CB1315F-400D-451D-BF02-3E3797EB3BFA}|CAPA_DATO\\CAPA_DATO.csproj|solutionrelative:capa_dato\\cd_entrega_item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CB1315F-400D-451D-BF02-3E3797EB3BFA}|CAPA_DATO\\CAPA_DATO.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\capa_dato\\cd_estados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CB1315F-400D-451D-BF02-3E3797EB3BFA}|CAPA_DATO\\CAPA_DATO.csproj|solutionrelative:capa_dato\\cd_estados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CB1315F-400D-451D-BF02-3E3797EB3BFA}|CAPA_DATO\\CAPA_DATO.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\capa_dato\\cd_proveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CB1315F-400D-451D-BF02-3E3797EB3BFA}|CAPA_DATO\\CAPA_DATO.csproj|solutionrelative:capa_dato\\cd_proveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CD_ESTADOS.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_DATO\\CD_ESTADOS.cs",
+              "RelativeDocumentMoniker": "CAPA_DATO\\CD_ESTADOS.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_DATO\\CD_ESTADOS.cs",
+              "RelativeToolTip": "CAPA_DATO\\CD_ESTADOS.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAAACEBAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T21:38:39.547Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CN_ESTADO.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_NEGOCIO\\CN_ESTADO.cs",
+              "RelativeDocumentMoniker": "CAPA_NEGOCIO\\CN_ESTADO.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_NEGOCIO\\CN_ESTADO.cs",
+              "RelativeToolTip": "CAPA_NEGOCIO\\CN_ESTADO.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T21:38:56.344Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ESTADOSController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\ESTADOSController.cs",
+              "RelativeDocumentMoniker": "API_Registro_de_empleados_MYPC\\Controllers\\ESTADOSController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\ESTADOSController.cs",
+              "RelativeToolTip": "API_Registro_de_empleados_MYPC\\Controllers\\ESTADOSController.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAAAKQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T18:13:49.374Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AM_ACTIVOS_ASIGNADOS.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Apis_models\\AM_ACTIVOS_ASIGNADOS.cs",
+              "RelativeDocumentMoniker": "API_Registro_de_empleados_MYPC\\Apis_models\\AM_ACTIVOS_ASIGNADOS.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Apis_models\\AM_ACTIVOS_ASIGNADOS.cs",
+              "RelativeToolTip": "API_Registro_de_empleados_MYPC\\Apis_models\\AM_ACTIVOS_ASIGNADOS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T04:12:58.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CE_ACTIVOS_ASIGNADOS - Copia.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_ENTIDAD\\CE_ACTIVOS_ASIGNADOS - Copia.cs",
+              "RelativeDocumentMoniker": "CAPA_ENTIDAD\\CE_ACTIVOS_ASIGNADOS - Copia.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_ENTIDAD\\CE_ACTIVOS_ASIGNADOS - Copia.cs",
+              "RelativeToolTip": "CAPA_ENTIDAD\\CE_ACTIVOS_ASIGNADOS - Copia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T04:12:14.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ACTIVOS_ASIGNADOSController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\ACTIVOS_ASIGNADOSController.cs",
+              "RelativeDocumentMoniker": "API_Registro_de_empleados_MYPC\\Controllers\\ACTIVOS_ASIGNADOSController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\ACTIVOS_ASIGNADOSController.cs",
+              "RelativeToolTip": "API_Registro_de_empleados_MYPC\\Controllers\\ACTIVOS_ASIGNADOSController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvx4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T00:27:04.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CD_PROVEEDORES.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_DATO\\CD_PROVEEDORES.cs",
+              "RelativeDocumentMoniker": "CAPA_DATO\\CD_PROVEEDORES.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_DATO\\CD_PROVEEDORES.cs",
+              "RelativeToolTip": "CAPA_DATO\\CD_PROVEEDORES.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T00:08:51.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CD_ENTREGA_ITEM.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_DATO\\CD_ENTREGA_ITEM.cs",
+              "RelativeDocumentMoniker": "CAPA_DATO\\CD_ENTREGA_ITEM.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_DATO\\CD_ENTREGA_ITEM.cs",
+              "RelativeToolTip": "CAPA_DATO\\CD_ENTREGA_ITEM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T23:57:56.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CD_ACTIVOS_ASIGNADOS.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_DATO\\CD_ACTIVOS_ASIGNADOS.cs",
+              "RelativeDocumentMoniker": "CAPA_DATO\\CD_ACTIVOS_ASIGNADOS.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_DATO\\CD_ACTIVOS_ASIGNADOS.cs",
+              "RelativeToolTip": "CAPA_DATO\\CD_ACTIVOS_ASIGNADOS.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAAAA8BAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T23:41:00.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CN_ACTIVOS_ASIGNADOS.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_NEGOCIO\\CN_ACTIVOS_ASIGNADOS.cs",
+              "RelativeDocumentMoniker": "CAPA_NEGOCIO\\CN_ACTIVOS_ASIGNADOS.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_NEGOCIO\\CN_ACTIVOS_ASIGNADOS.cs",
+              "RelativeToolTip": "CAPA_NEGOCIO\\CN_ACTIVOS_ASIGNADOS.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T23:38:35.33Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

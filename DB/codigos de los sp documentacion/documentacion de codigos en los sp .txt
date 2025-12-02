@@ -1,0 +1,68 @@
+Documentación de Códigos Personalizados en SP del Proyecto
+
+Propósito:
+Los siguientes códigos negativos se implementaron en los procedimientos almacenados (SP) 
+para representar distintos escenarios de validación, errores y control de flujo en las operaciones del sistema. 
+Se eligieron valores negativos para evitar colisión con códigos de éxito y facilitar su interpretación durante la depuración.
+
+
+Códigos y Significado:
+
+-101: Entidad relacionada no encontrada o no válida
+       (ej. Id_Persona, Id_Estado, Id_Proveedor, etc.)
+
+-102: Registro vinculado inexistente
+       (ej. entrega, inventario, rol activo)
+
+-103: Valor de catálogo inválido
+       (ej. marca, tipo de producto, tipo de activo)
+
+-104: Dato duplicado, insuficiente o inválido
+       (ej. nombre de usuario ya existe, stock insuficiente)
+
+-105: Falta parámetro obligatorio para la operación
+       (ej. Id_Rol, Id_Entrega, Id_Usuario)
+
+-106: Identificador inexistente al consultar o actualizar
+
+-107: Consulta general sin resultados
+
+-108: Filtro aplicado sin coincidencias
+
+-109: Clave foránea inválida al actualizar
+       (ej. rol o estado inactivo)
+
+-110 a -114: Códigos secundarios de control
+       (ej. errores en búsqueda exacta, conflictos cruzados)
+
+-999: Acción no reconocida o valor de acción inválido
+
+
+Distribución por Procedimiento:
+
+SP_TBL_ENTREGA_ACTIVOS_4_9_EXT:
+    -101, -102, -106, -107, -108, -999
+
+SP_TBL_ENTREGA_ACTIVOS_ITEM_4_9_EXT:
+    -101 a -105, -106, -108, -109, -999
+
+SP_TBL_PRODUCTO_4_9_EXT:
+    -101 a -106, -110, -999
+
+SP_INGRESO_INVENTARIO_4_9_EXT:
+    (si fue implementado)
+    -101, -102, -103, -999
+
+SP_TBL_ACTIVOS_ASIGNADOS_4_9_EXT:
+    -101 a -106, -107 a -114, -999
+
+SP_TBL_ROLES_4_9_EXT:
+    -101 a -111, -999
+
+SP_TBL_USUARIOS_4_9_EXT:
+    -101 a -114, -999
+
+Notas finales:
+- Todos los mensajes se expresan de forma clara y comprensible para usuarios técnicos y no técnicos.
+- Se evita incluir el código en el mensaje devuelto al usuario final, para mantener legibilidad.
+- Las validaciones cruzadas son implementadas por SP según su contexto funcional.

@@ -1,0 +1,12 @@
+﻿namespace API_Registro_de_empleados_MYPC.Apis_models
+{
+    public class AM_Departamento
+    {
+        public int? Id_Departamento { get; set; }
+        public string? Nombre { get; set; }
+        public string? Descripcion { get; set; }
+        public int? Id_Creador { get; set; }
+        public int? Id_Modificador { get; set; }
+        public int? Id_Estado { get; set; }
+    }
+}

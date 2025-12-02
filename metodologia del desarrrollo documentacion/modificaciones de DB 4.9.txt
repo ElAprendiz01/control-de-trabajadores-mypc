@@ -1,0 +1,172 @@
+Documentación Integral del Módulo de Gestión de Inventario, Asignaciones y Usuarios
+
+Base de datos: Registro_De_Empleado_MyPC
+
+
+Durante la construcción de este módulo se diseñó y reforzó todo el flujo lógico para controlar productos,
+ inventario, entregas, asignación de activos a personas, roles, usuarios del sistema y operaciones relacionadas. 
+Se enfocó en validaciones estrictas, control de integridad referencial, seguridad transaccional, y trazabilidad de información crítica.
+
+Documentación detallada de todos los procedimientos (SP), su lógica, cambios aplicados y la secuencia operativa recomendada.
+
+1. SP_TBL_PRODUCTO_4_9_EXT
+
+Propósito:
+Registrar y actualizar productos en el sistema, junto con la creación automática del inventario para ese producto.
+
+Cambios aplicados:
+- Eliminación del trigger TRG_Producto_AgregarInventario (que solo ponía stock en 0)
+- Inserción directa del registro en Tbl_Inventario desde el mismo SP
+- Se agregó el parámetro @Cantidad_Inicial
+- Se incluyó @Fecha_Ingreso como parámetro opcional
+- Validaciones de claves foráneas: proveedor, marca, tipo, estado
+- Uso de SCOPE_IDENTITY() para vincular Id_Producto al inventario
+- Manejo de transacciones con TRY-CATCH
+- Mensajes expresivos sin códigos técnicos
+
+Operaciones:
+- Acción 1: Inserta producto y su inventario en un solo paso
+- Acción 2: Actualiza los datos del producto
+
+
+2. SP_INGRESO_INVENTARIO_4_9_EXT (opcional, si fue implementado)
+
+Propósito:
+Permitir la carga posterior de stock a un producto ya existente.
+
+Cambios:
+- Validación de existencia del inventario según Id_Producto
+- Validación de cantidad > 0
+- Inserción de fecha de ingreso si no se pasa
+- Mensajes tipo "bro", control expresivo
+
+
+3. SP_TBL_ENTREGA_ACTIVOS_4_9_EXT
+
+Propósito:
+Registrar la entrega de equipos en lote (entrega como encabezado)
+
+Cambios:
+- Validaciones de existencia: estado, campos obligatorios
+- Registro del acto de entrega (fecha, comentarios, persona asociada si aplica)
+- Se mantiene compatibilidad con ítems múltiples por entrega
+- Código limpio, sin prefijos de error
+
+
+4. SP_TBL_ENTREGA_ACTIVOS_ITEM_4_9_EXT
+
+Propósito:
+Registrar los ítems entregados dentro de una entrega, gestionando el stock asociado.
+
+Cambios:
+- Validación de existencia de entrega y producto en inventario
+- Verificación de stock suficiente antes de descontar
+- Se eliminan códigos tipo EI00
+- Control de @@ROWCOUNT = 0 en consultas
+- Inserta en Tbl_Entrega_Activos_Item y actualiza Tbl_Inventario esta opción es para restar 
+del inventario ya no necesitamos el trigger aunque no se si esta Ma la ide ajaja 
+- Transacción blindada con TRY-CATCH
+- Acciones: inserción de ítem, listado por entrega, consulta exacta
+
+
+5. SP_TBL_ACTIVOS_ASIGNADOS_4_9_EXT
+
+Propósito:
+Asignar activos a personas y registrar su devolución.
+
+Cambios:
+- Validación estricta de Id_Persona, Id_Entrega, Tipo_Activo, Estado
+- Refactor del SP para automatizar recuperación del Id_Persona según entrega
+- Eliminación de bloque común para acciones 1 y 2 que causaba validación prematura
+- Acción 2 ajustada: si no se proporciona Id_Persona, lo resuelve automáticamente desde la asignación
+- Uso de @@ROWCOUNT = 0 en consultas generales, filtros y exactas
+- Mensajes amigables
+- Consultas con WITH (NOLOCK) para eficiencia de lectura, aunque me puse a investigar esta función y resulta que 
+me podría generar varios errores como lecturas sucias y es vulnerable ante varios ataques
+ por eso solo la usamos en al consulta básica creo jajaja. preguntare al docente.
+
+Acciones:
+1 = Asignar activo
+2 = Registrar devolución
+3 = Listar todos
+4 = Listar por persona
+5 = Consulta exacta
+
+6. SP_TBL_ROLES_4_9_EXT
+
+Propósito:
+Administrar roles del sistema.
+
+Cambios:
+- Validación de existencia de estado antes de insertar o actualizar
+- Prevención de nombres duplicados
+- Se eliminaron códigos tipo RO00
+- Consultas con control de @@ROWCOUNT = 0
+- Filtro por nombre incluido
+- Nombre de rol actualizado usando COALESCE
+
+Acciones:
+1 = Insertar
+2 = Actualizar
+3 = Listado general
+4 = Filtro LIKE por nombre
+5 = Consulta exacta por ID
+
+
+7. SP_TBL_USUARIOS_4_9_EXT
+
+Propósito:
+Administrar usuarios del sistema, su autenticación, asignación de roles y vínculos con personas.
+
+Cambios:
+- Validación estricta de existencia para: persona, rol y estado
+- Detección de nombre de usuario duplicado
+- Validación cruzada en actualización (verifica existencia del usuario antes de aplicar cambios)
+- Consultas enriquecidas con JOIN a Tbl_Roles para traer el nombre del rol
+- Consultas con control de @@ROWCOUNT = 0
+- Filtro LIKE sobre Usuario
+- Mensajes claros y expresivos
+
+Acciones:
+1 = Crear usuario
+2 = Actualizar usuario
+3 = Listar usuarios
+4 = Buscar por nombre
+5 = Consulta exacta
+
+8. Control de códigos personalizados
+
+Todos los SP comparten un esquema común de códigos negativos para validar errores,
+ documentado por separado. Los mensajes son expresivos, amigables y consistentes, 
+sin mostrar los códigos técnicos al usuario final. Ver documento paralelo de códigos para más detalles.
+
+9. Refuerzo general aplicado a todos los SP
+
+- Uso de transacciones en operaciones críticas (INSERT + UPDATE simultáneos)
+- Validaciones de existencia antes de operar
+- Control con @@ROWCOUNT = 0 en consultas
+- Consistencia de nombres de SP con sufijo 4_9_EXT 4_9 es la version que llevo ya modificando 
+y EXT significa extendido, donde he anexado mas datos y validaciones. 
+
+- Comentarios técnicos estratégicos en cada bloque de código
+- Adaptabilidad modular para escalar o integrar nuevas funcionalidades
+
+
+10. Flujo operacional esperado
+
+1. Registrar productos junto con su inventario inicial
+2. Cargar stock adicional si aplica (ingreso inventario)
+3. Registrar entrega de activos por lote (encabezado)
+4. Agregar ítems a la entrega y descontar del inventario
+5. Asignar activos a personas desde una entrega
+6. Registrar devolución de activos
+7. Consultar estado de roles, usuarios, productos y entregas
+8. Administrar usuarios y sus accesos mediante roles
+
+Observación final
+
+Este módulo fue desarrollado con énfasis en escalabilidad, 
+control lógico y trazabilidad completa de las operaciones relacionadas con productos, 
+activos entregados, usuarios y su gestión.
+ Toda la lógica implementada puede auditarse y extenderse 
+fácilmente para propósitos de seguridad, no creo que sea seguro, lo que se que es seguro que el docente Héctor va a intentar quebrar el programa.

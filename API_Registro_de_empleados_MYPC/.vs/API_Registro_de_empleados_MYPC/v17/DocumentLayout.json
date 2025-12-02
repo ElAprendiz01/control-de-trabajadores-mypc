@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\api_registro_de_empleados_mypc\\controllers\\contratocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|solutionrelative:api_registro_de_empleados_mypc\\controllers\\contratocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\api_registro_de_empleados_mypc\\controllers\\contactocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|solutionrelative:api_registro_de_empleados_mypc\\controllers\\contactocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\api_registro_de_empleados_mypc\\controllers\\activos_asignadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|solutionrelative:api_registro_de_empleados_mypc\\controllers\\activos_asignadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\api_registro_de_empleados_mypc\\controllers\\catalogocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|solutionrelative:api_registro_de_empleados_mypc\\controllers\\catalogocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B28D3701-D35E-48B4-BF33-B91C478AD21D}|CAPA_NEGOCIO\\CAPA_NEGOCIO.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\capa_negocio\\cn_contrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B28D3701-D35E-48B4-BF33-B91C478AD21D}|CAPA_NEGOCIO\\CAPA_NEGOCIO.csproj|solutionrelative:capa_negocio\\cn_contrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\api_registro_de_empleados_mypc\\controllers\\estadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70C3A18-A68A-4866-9C09-491EF45E5F46}|API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC.csproj|solutionrelative:api_registro_de_empleados_mypc\\controllers\\estadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B28D3701-D35E-48B4-BF33-B91C478AD21D}|CAPA_NEGOCIO\\CAPA_NEGOCIO.csproj|c:\\users\\dell\\onedrive\\escritorio\\taller de desarrollo web en entorno a servidor\\api_registro_de_empleados_mypc\\capa_negocio\\cn_contacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B28D3701-D35E-48B4-BF33-B91C478AD21D}|CAPA_NEGOCIO\\CAPA_NEGOCIO.csproj|solutionrelative:capa_negocio\\cn_contacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CN_CONTRATO.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_NEGOCIO\\CN_CONTRATO.cs",
+              "RelativeDocumentMoniker": "CAPA_NEGOCIO\\CN_CONTRATO.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_NEGOCIO\\CN_CONTRATO.cs",
+              "RelativeToolTip": "CAPA_NEGOCIO\\CN_CONTRATO.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:43:14.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ACTIVOS_ASIGNADOSController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\ACTIVOS_ASIGNADOSController.cs",
+              "RelativeDocumentMoniker": "API_Registro_de_empleados_MYPC\\Controllers\\ACTIVOS_ASIGNADOSController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\ACTIVOS_ASIGNADOSController.cs",
+              "RelativeToolTip": "API_Registro_de_empleados_MYPC\\Controllers\\ACTIVOS_ASIGNADOSController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAQwGIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:31:49.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CONTRATOController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\CONTRATOController.cs",
+              "RelativeDocumentMoniker": "API_Registro_de_empleados_MYPC\\Controllers\\CONTRATOController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\CONTRATOController.cs",
+              "RelativeToolTip": "API_Registro_de_empleados_MYPC\\Controllers\\CONTRATOController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAowK8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:27:40.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CN_Contacto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_NEGOCIO\\CN_Contacto.cs",
+              "RelativeDocumentMoniker": "CAPA_NEGOCIO\\CN_Contacto.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\CAPA_NEGOCIO\\CN_Contacto.cs",
+              "RelativeToolTip": "CAPA_NEGOCIO\\CN_Contacto.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T03:32:52.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactoController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\ContactoController.cs",
+              "RelativeDocumentMoniker": "API_Registro_de_empleados_MYPC\\Controllers\\ContactoController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\ContactoController.cs",
+              "RelativeToolTip": "API_Registro_de_empleados_MYPC\\Controllers\\ContactoController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAIMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T03:30:20.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ESTADOSController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\ESTADOSController.cs",
+              "RelativeDocumentMoniker": "API_Registro_de_empleados_MYPC\\Controllers\\ESTADOSController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\ESTADOSController.cs",
+              "RelativeToolTip": "API_Registro_de_empleados_MYPC\\Controllers\\ESTADOSController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwGwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T03:27:30.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CATALOGOController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\CATALOGOController.cs",
+              "RelativeDocumentMoniker": "API_Registro_de_empleados_MYPC\\Controllers\\CATALOGOController.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Escritorio\\taller de desarrollo web en entorno a servidor\\API_Registro_de_empleados_MYPC\\API_Registro_de_empleados_MYPC\\Controllers\\CATALOGOController.cs",
+              "RelativeToolTip": "API_Registro_de_empleados_MYPC\\Controllers\\CATALOGOController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAIwIgAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T03:26:09.218Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

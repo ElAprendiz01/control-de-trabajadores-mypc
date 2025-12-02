@@ -1,0 +1,59 @@
+{
+  "proyecto": "API empresarial para gestión de empleados con control de acceso basado en roles y permisos",
+  "objetivo": "Regular el acceso a funcionalidades del sistema según el rol y los permisos del usuario, garantizando trazabilidad, seguridad y escalabilidad",
+  "tablas": {
+    "Tbl_Permisos": {
+      "descripcion": "Define acciones funcionales como 'CanCrearEstado' o 'CanVerReportes'",
+      "campos": ["Id_Permiso", "Clave", "Descripcion", "Id_Creador", "Id_Modificador", "Fecha_Creacion", "Fecha_Modificacion"]
+    },
+    "Tbl_Roles": {
+      "descripcion": "Agrupa permisos en perfiles lógicos como 'Administrador' o 'Consulta'",
+      "campos": ["Id_Rol", "Nombre", "Id_Creador", "Id_Modificador", "Id_Estado"]
+    },
+    "Tbl_Roles_Permisos": {
+      "descripcion": "Relaciona roles con sus permisos. Permite herencia de permisos sin vincular directamente a usuarios",
+      "campos": ["Id_Rol", "Id_Permiso", "Id_Creador", "Id_Modificador", "Fecha_Creacion", "Fecha_Modificacion"]
+    },
+    "Tbl_Usuarios": {
+      "descripcion": "Registra cada usuario y lo vincula a un rol",
+      "campos": ["Id_Usuario", "Usuario", "Contrasena", "Id_Rol", "Id_Persona", "Id_Estado", "Id_Creador", "Id_Modificador", "Fecha_Creacion", "Fecha_Modificacion"]
+    }
+  },
+  "flujo_logico": {
+    "pasos": [
+      "1. Registrar permisos funcionales en Tbl_Permisos",
+      "2. Crear roles en Tbl_Roles",
+      "3. Asignar permisos a roles en Tbl_Roles_Permisos",
+      "4. Asignar roles a usuarios en Tbl_Usuarios",
+      "5. Al hacer login, obtener Id_Rol y recuperar permisos del rol",
+      "6. Inyectar los permisos como claims en el token JWT"
+    ]
+  },
+  "validaciones_api": {
+    "administrador": {
+      "acceso": "Total",
+      "permisos": "Puede crear, editar, eliminar, listar y gestionar roles/permisos"
+    },
+    "usuario_consulta": {
+      "acceso": "Limitado",
+      "permisos": "Solo puede ver, filtrar o listar datos. No tiene acceso a SPs de creación o actualización"
+    },
+    "endpoints": {
+      "verificacion": "Cada endpoint valida el JWT y verifica si el usuario tiene el permiso necesario definido en los claims",
+      "decoradores": [
+        "[Authorize]",
+        "[HasPermission(\"CanCrearEstado\")]"
+      ]
+    },
+    "parametros_evaluados": [
+      "@Accion",
+      "@Id_Creador",
+      "@Id_Modificador",
+      "@Clave",
+      "@Id_Rol",
+      "@Id_Usuario",
+      "@Id_Estado"
+    ]
+  },
+  "objetivo_final": "Construir una API trazable, segura y adaptable que administre el acceso de usuarios según su rol y los permisos definidos por el negocio"
+}

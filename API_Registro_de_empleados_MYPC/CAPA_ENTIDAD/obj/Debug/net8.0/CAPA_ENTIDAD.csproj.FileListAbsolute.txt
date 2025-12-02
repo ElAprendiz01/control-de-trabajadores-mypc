@@ -1,0 +1,13 @@
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\bin\Debug\net8.0\CAPA_ENTIDAD.deps.json
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\bin\Debug\net8.0\CAPA_ENTIDAD.dll
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\bin\Debug\net8.0\CAPA_ENTIDAD.pdb
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\obj\Debug\net8.0\CAPA_ENTIDAD.csproj.AssemblyReference.cache
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\obj\Debug\net8.0\CAPA_ENTIDAD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\obj\Debug\net8.0\CAPA_ENTIDAD.AssemblyInfoInputs.cache
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\obj\Debug\net8.0\CAPA_ENTIDAD.AssemblyInfo.cs
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\obj\Debug\net8.0\CAPA_ENTIDAD.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\obj\Debug\net8.0\CAPA_ENTIDAD.sourcelink.json
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\obj\Debug\net8.0\CAPA_ENTIDAD.dll
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\obj\Debug\net8.0\refint\CAPA_ENTIDAD.dll
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\obj\Debug\net8.0\CAPA_ENTIDAD.pdb
+C:\Users\Dell\OneDrive\Escritorio\taller de desarrollo web en entorno a servidor\API_Registro_de_empleados_MYPC\CAPA_ENTIDAD\obj\Debug\net8.0\ref\CAPA_ENTIDAD.dll

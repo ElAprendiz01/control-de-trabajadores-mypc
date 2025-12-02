@@ -1,0 +1,123 @@
+
+🏗️ Nombre del Proyecto
+ Registro_De_Empleado_MyPC – Base de datos central para la gestión de personal, proveedores, productos, inventario y entrega de activos.
+
+---
+
+ 🎯 Objetivo General
+Construir desde cero una base de datos normalizada en SQL Server para registrar y gestionar empleados, contrataciones, proveedores y activos físicos (como equipos y materiales), asegurando trazabilidad, consistencia, escalabilidad y control de auditoría.
+
+---
+
+ 📘 Modelo Lógico Global
+
+ 1. Tablas Maestras
+
+- `Cls_Estado`: Estados generales del sistema (Activo, Inactivo, Asignado, Disponible...).
+- `Cls_Tipo_Catalogo` y `Cls_Catalogo`: Estructura extensible para clasificaciones como género, tipo de activo, marca, etc.
+- Auditoría base**: Todas las tablas tienen `Id_Creador`, `Id_Modificador`, `Fecha_Creacion`, `Fecha_Modificacion` y `Id_Estado`.
+
+---
+
+ 2. Recursos Humanos
+
+- `Tbl_Datos_Personales`: Identidad y datos generales.
+- `Tbl_Contacto` y `Tbl_Direcciones`: Datos de contacto referenciados por persona.
+- `Tbl_Departamento` y `Tbl_Puesto`: Organización jerárquica y salarial.
+- `Tbl_Gestion_Personal` y `Tbl_Contrato`: Seguimiento laboral y contractual.
+
+---
+ 3. Control de Acceso
+
+- `Tbl_Roles` y `Tbl_Usuarios`: Autenticación y perfiles de usuarios ligados a empleados.
+
+---
+
+ 4. Proveedores
+
+- `Tbl_Proveedores`: Relacionado con `Tbl_Datos_Personales`, `Tbl_Contacto` y `Tbl_Direcciones`.
+- Guarda RUC, contacto y estado del proveedor.
+
+---
+
+### 5. Productos e Inventario
+
+- `Tbl_Producto`: Información del producto (detalle, marca, tipo, proveedor).
+- `Tbl_Inventario`: Stock disponible, fecha de ingreso y vencimiento, por producto.
+
+---
+
+ 📦 Gestión de Activos Asignados
+
+💡 Problema resuelto
+> Se necesitaba asignar **múltiples productos diferentes** a una misma persona en una **sola entrega agrupada**, con trazabilidad completa y sin registrar múltiples asignaciones ni múltiples detalles separados.
+
+---
+
+ ✅ Solución de diseño implementada
+ 1. `Tbl_Entrega_Activos` (encabezado)
+- Representa **una sola entrega** (lote).
+- Incluye observaciones, fecha y trazabilidad.
+- Se genera un único `Id_Entrega`.
+
+ 2. `Tbl_Entrega_Activos_Item` (detalle)
+- Registra **cada producto diferente** entregado en el lote.
+- Cada fila contiene `Id_Inventario`, cantidad y se asocia a un `Id_Entrega`.
+
+ 3. `Tbl_Activos_Asignados`
+- En lugar de asignar producto por producto, ahora solo se guarda el `Id_Entrega`, indicando que **todo el grupo fue asignado** a una persona con una sola línea.
+
+---
+
+🔁 Flujo resumido
+
+1. Se inserta una fila en `Tbl_Entrega_Activos` → genera `Id_Entrega = X`.
+2. Se agregan múltiples productos en `Tbl_Entrega_Activos_Item` con `Id_Entrega = X`.
+3. Se relaciona `Id_Entrega` con `Tbl_Activos_Asignados` → asignación única de todo el lote.
+
+---
+
+ 📂 Script de Tablas (Fragmento de diseño clave)
+
+```sql
+CREATE TABLE Tbl_Entrega_Activos (
+    Id_Entrega INT PRIMARY KEY IDENTITY(1,1),
+    Observaciones NVARCHAR(250),
+    Fecha_Entrega DATE DEFAULT GETDATE(),
+    Fecha_Modificacion DATETIME NOT NULL,
+    Id_Creador INT NOT NULL,
+    Id_Modificador INT NOT NULL,
+    Id_Estado INT REFERENCES Cls_Estado(Id_Estado)
+);
+
+CREATE TABLE Tbl_Entrega_Activos_Item (
+    Id_Item INT PRIMARY KEY IDENTITY(1,1),
+    Id_Entrega INT REFERENCES Tbl_Entrega_Activos(Id_Entrega),
+    Id_Inventario INT REFERENCES Tbl_Inventario(Id_Inventario),
+    Cantidad INT NOT NULL
+);
+
+CREATE TABLE Tbl_Activos_Asignados (
+    Id_ActivoAsignado INT PRIMARY KEY IDENTITY(1,1),
+    Id_Persona INT REFERENCES Tbl_Datos_Personales(Id_Persona),
+    Id_Entrega INT REFERENCES Tbl_Entrega_Activos(Id_Entrega),
+    Tipo_Activo INT REFERENCES Cls_Catalogo(Id_Catalogo),
+    Codigo_Interno NVARCHAR(50),
+    Fecha_Asignacion DATE DEFAULT GETDATE(),
+    Fecha_Devolucion DATE NULL,
+    Fecha_Modificacion DATETIME NOT NULL,
+    Id_Creador INT NOT NULL,
+    Id_Modificador INT NOT NULL,
+    Id_Estado INT REFERENCES Cls_Estado(Id_Estado)
+);
+```
+
+---
+
+ 🔐 Ventajas de esta lógica
+
+- Entregas grupales controladas con un solo ID.
+- Reducción de registros redundantes y control centralizado.
+- Escalabilidad total**: puedes incorporar firmas, devoluciones, documentación, versión de entregas futuras, etc.
+
+

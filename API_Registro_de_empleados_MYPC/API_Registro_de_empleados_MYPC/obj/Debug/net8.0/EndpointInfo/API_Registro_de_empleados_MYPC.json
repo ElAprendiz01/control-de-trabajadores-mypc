@@ -1,0 +1,5328 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "API_Registro_de_empleados_MYPC",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/ACTIVOS_ASIGNADOS/Listar_activos_asignados": {
+      "get": {
+        "tags": [
+          "ACTIVOS_ASIGNADOS"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ACTIVOS_ASIGNADOS"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ACTIVOS_ASIGNADOS"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ACTIVOS_ASIGNADOS"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ACTIVOS_ASIGNADOS/Filtrar_activos_asignados": {
+      "get": {
+        "tags": [
+          "ACTIVOS_ASIGNADOS"
+        ],
+        "parameters": [
+          {
+            "name": "id_persona",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ACTIVOS_ASIGNADOS"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ACTIVOS_ASIGNADOS"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ACTIVOS_ASIGNADOS"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ACTIVOS_ASIGNADOS/Insertar_activo_asignado": {
+      "post": {
+        "tags": [
+          "ACTIVOS_ASIGNADOS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ACTIVOS_ASIGNADOS"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ACTIVOS_ASIGNADOS"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ACTIVOS_ASIGNADOS"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ACTIVOS_ASIGNADOS/Actualizar_activo_asignado": {
+      "put": {
+        "tags": [
+          "ACTIVOS_ASIGNADOS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ACTIVOS_ASIGNADOS"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ACTIVOS_ASIGNADOS"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ACTIVOS_ASIGNADOS"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ACTIVOS_ASIGNADOS/Buscar_activos_asignados_por_ID": {
+      "get": {
+        "tags": [
+          "ACTIVOS_ASIGNADOS"
+        ],
+        "parameters": [
+          {
+            "name": "id_activos_Asignado",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ACTIVOS_ASIGNADOS"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ACTIVOS_ASIGNADOS"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ACTIVOS_ASIGNADOS"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/CATALOGO/Listar_catalogo": {
+      "get": {
+        "tags": [
+          "CATALOGO"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CATALOGO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CATALOGO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CATALOGO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/CATALOGO/Filtrar_catalogo": {
+      "get": {
+        "tags": [
+          "CATALOGO"
+        ],
+        "parameters": [
+          {
+            "name": "nombre",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CATALOGO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CATALOGO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CATALOGO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/CATALOGO/insertar_catalogo": {
+      "post": {
+        "tags": [
+          "CATALOGO"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CATALOGO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CATALOGO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CATALOGO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CATALOGO/actualizar_catalogo": {
+      "put": {
+        "tags": [
+          "CATALOGO"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CATALOGO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CATALOGO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CATALOGO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CATALOGO/Buscar_catalogo_por_id": {
+      "get": {
+        "tags": [
+          "CATALOGO"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CATALOGO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CATALOGO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CATALOGO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Contacto/Listar_contacto": {
+      "get": {
+        "tags": [
+          "Contacto"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Contacto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Contacto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Contacto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Contacto/Filtrar_contacto": {
+      "get": {
+        "tags": [
+          "Contacto"
+        ],
+        "parameters": [
+          {
+            "name": "id_persona",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Contacto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Contacto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Contacto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Contacto/Buscar_contacto_por_id": {
+      "get": {
+        "tags": [
+          "Contacto"
+        ],
+        "parameters": [
+          {
+            "name": "id_contacto",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Contacto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Contacto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Contacto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Contacto/Insertar_Contacto": {
+      "post": {
+        "tags": [
+          "Contacto"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Contacto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Contacto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Contacto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Contacto/Actualizar_Contacto": {
+      "put": {
+        "tags": [
+          "Contacto"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Contacto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Contacto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Contacto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CONTRATO/Buscar_contrato_por_id_persona": {
+      "get": {
+        "tags": [
+          "CONTRATO"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CONTRATO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CONTRATO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CONTRATO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/CONTRATO/Listar_contratos": {
+      "get": {
+        "tags": [
+          "CONTRATO"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CONTRATO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CONTRATO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CONTRATO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/CONTRATO/Buscar_contrato_por_id": {
+      "get": {
+        "tags": [
+          "CONTRATO"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CONTRATO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CONTRATO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_CONTRATO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/CONTRATO/Insertar_contrato": {
+      "post": {
+        "tags": [
+          "CONTRATO"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CONTRATO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CONTRATO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CONTRATO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/CONTRATO/Actualizar_contrato": {
+      "put": {
+        "tags": [
+          "CONTRATO"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CONTRATO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CONTRATO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_CONTRATO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/controlador_de_acceso/Registrarse": {
+      "post": {
+        "tags": [
+          "controlador_de_acceso"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/controlador_de_acceso/LOGIN": {
+      "post": {
+        "tags": [
+          "controlador_de_acceso"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DATOS_PERSONALES/Listar_datos_personales": {
+      "get": {
+        "tags": [
+          "DATOS_PERSONALES"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_DATOS_PERSONALES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_DATOS_PERSONALES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_DATOS_PERSONALES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/DATOS_PERSONALES/Filtrar_datos_personales": {
+      "get": {
+        "tags": [
+          "DATOS_PERSONALES"
+        ],
+        "parameters": [
+          {
+            "name": "nombre",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_DATOS_PERSONALES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_DATOS_PERSONALES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_DATOS_PERSONALES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/DATOS_PERSONALES/Buscar_datos_personales_por_id": {
+      "get": {
+        "tags": [
+          "DATOS_PERSONALES"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_DATOS_PERSONALES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_DATOS_PERSONALES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_DATOS_PERSONALES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/DATOS_PERSONALES/insertar_datos_personales": {
+      "post": {
+        "tags": [
+          "DATOS_PERSONALES"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_DATOS_PERSONALES"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_DATOS_PERSONALES"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_DATOS_PERSONALES"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DATOS_PERSONALES/actualizar_datos_personales": {
+      "put": {
+        "tags": [
+          "DATOS_PERSONALES"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_DATOS_PERSONALES"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_DATOS_PERSONALES"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_DATOS_PERSONALES"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Departamento/Listar_departamento": {
+      "get": {
+        "tags": [
+          "Departamento"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Departamento"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Departamento"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Departamento"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Departamento/Filtrar_departamento": {
+      "get": {
+        "tags": [
+          "Departamento"
+        ],
+        "parameters": [
+          {
+            "name": "nombre",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Departamento"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Departamento"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Departamento"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Departamento/Buscar_departamento_por_id": {
+      "get": {
+        "tags": [
+          "Departamento"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Departamento"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Departamento"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Departamento"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Departamento/Insertar_departamento": {
+      "post": {
+        "tags": [
+          "Departamento"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Departamento"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Departamento"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Departamento"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Departamento/Actualizar_departamento": {
+      "put": {
+        "tags": [
+          "Departamento"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Departamento"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Departamento"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Departamento"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Direccion/Listar_Direccion": {
+      "get": {
+        "tags": [
+          "Direccion"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Direccion"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Direccion"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Direccion"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Direccion/Filtrar_Direccion": {
+      "get": {
+        "tags": [
+          "Direccion"
+        ],
+        "parameters": [
+          {
+            "name": "id_persona",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Direccion"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Direccion"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Direccion"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Direccion/Buscar_Direccion_por_id": {
+      "get": {
+        "tags": [
+          "Direccion"
+        ],
+        "parameters": [
+          {
+            "name": "id_direccion",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Direccion"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Direccion"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Direccion"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Direccion/Insertar_Direccion": {
+      "post": {
+        "tags": [
+          "Direccion"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Direccion"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Direccion"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Direccion"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Direccion/Actualizar_Direccion": {
+      "put": {
+        "tags": [
+          "Direccion"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Direccion"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Direccion"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Direccion"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ENTREGA_ITEM/Listar_items": {
+      "get": {
+        "tags": [
+          "ENTREGA_ITEM"
+        ],
+        "parameters": [
+          {
+            "name": "idEntrega",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ITEM"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ITEM"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ITEM"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ENTREGA_ITEM/Buscar_item_por_id": {
+      "get": {
+        "tags": [
+          "ENTREGA_ITEM"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ITEM"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ITEM"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ITEM"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ENTREGA_ITEM/insertar_item": {
+      "post": {
+        "tags": [
+          "ENTREGA_ITEM"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ENTREGA_ITEM"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ENTREGA_ITEM"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ENTREGA_ITEM"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ENTREGaACTIVO/Listar_entregas": {
+      "get": {
+        "tags": [
+          "ENTREGaACTIVO"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ACTIVO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ACTIVO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ACTIVO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ENTREGaACTIVO/Filtrar_entregas": {
+      "get": {
+        "tags": [
+          "ENTREGaACTIVO"
+        ],
+        "parameters": [
+          {
+            "name": "fechaEntrega",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ACTIVO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ACTIVO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ACTIVO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ENTREGaACTIVO/Insertar_entrega": {
+      "post": {
+        "tags": [
+          "ENTREGaACTIVO"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ENTREGA_ACTIVO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ENTREGA_ACTIVO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ENTREGA_ACTIVO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ENTREGaACTIVO/actualizar_entrega": {
+      "put": {
+        "tags": [
+          "ENTREGaACTIVO"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ENTREGA_ACTIVO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ENTREGA_ACTIVO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ENTREGA_ACTIVO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ENTREGaACTIVO/Buscar_entrega_por_id": {
+      "get": {
+        "tags": [
+          "ENTREGaACTIVO"
+        ],
+        "parameters": [
+          {
+            "name": "ID_ENTREGA_ACTIVO",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ACTIVO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ACTIVO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ENTREGA_ACTIVO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ESTADOS/Listar_estado": {
+      "get": {
+        "tags": [
+          "ESTADOS"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ESTADO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ESTADO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ESTADO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ESTADOS/Filtrar_estado": {
+      "get": {
+        "tags": [
+          "ESTADOS"
+        ],
+        "parameters": [
+          {
+            "name": "estado",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ESTADO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ESTADO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ESTADO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ESTADOS/insertarEstados": {
+      "post": {
+        "tags": [
+          "ESTADOS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ESTADOS"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ESTADOS"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ESTADOS"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ESTADOS/actualizarEstados": {
+      "put": {
+        "tags": [
+          "ESTADOS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ESTADOS"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ESTADOS"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ESTADOS"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ESTADOS/Buscar_estado_por_id": {
+      "get": {
+        "tags": [
+          "ESTADOS"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ESTADO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ESTADO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ESTADO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GESTIONES_PERSONALES/Listar_gestiones_personales": {
+      "get": {
+        "tags": [
+          "GESTIONES_PERSONALES"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_GESTIONES_PERSONALES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_GESTIONES_PERSONALES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_GESTIONES_PERSONALES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GESTIONES_PERSONALES/Filtrar_gestiones_personales_por_persona": {
+      "get": {
+        "tags": [
+          "GESTIONES_PERSONALES"
+        ],
+        "parameters": [
+          {
+            "name": "idPersona",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_GESTIONES_PERSONALES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_GESTIONES_PERSONALES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_GESTIONES_PERSONALES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GESTIONES_PERSONALES/Buscar_gestion_por_id": {
+      "get": {
+        "tags": [
+          "GESTIONES_PERSONALES"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_GESTIONES_PERSONALES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_GESTIONES_PERSONALES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_GESTIONES_PERSONALES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GESTIONES_PERSONALES/Insertar_gestion_personal": {
+      "post": {
+        "tags": [
+          "GESTIONES_PERSONALES"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_GESTIONES_PERSONALES"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_GESTIONES_PERSONALES"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_GESTIONES_PERSONALES"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/GESTIONES_PERSONALES/Actualizar_gestion_personal": {
+      "put": {
+        "tags": [
+          "GESTIONES_PERSONALES"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_GESTIONES_PERSONALES"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_GESTIONES_PERSONALES"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_GESTIONES_PERSONALES"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/INVENTARIO/Listar_inventario": {
+      "get": {
+        "tags": [
+          "INVENTARIO"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_INVENTARIO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_INVENTARIO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_INVENTARIO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/INVENTARIO/Filtrar_inventario_con_ID_producto": {
+      "get": {
+        "tags": [
+          "INVENTARIO"
+        ],
+        "parameters": [
+          {
+            "name": "ID_Producto",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_INVENTARIO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_INVENTARIO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_INVENTARIO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/INVENTARIO/Buscar_inventario_por_id": {
+      "get": {
+        "tags": [
+          "INVENTARIO"
+        ],
+        "parameters": [
+          {
+            "name": "id_inventario",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_INVENTARIO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_INVENTARIO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_INVENTARIO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/PRODUCTO/Listar_productos": {
+      "get": {
+        "tags": [
+          "PRODUCTO"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PRODUCTO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PRODUCTO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PRODUCTO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/PRODUCTO/Filtrar_productos_por_proveedor": {
+      "get": {
+        "tags": [
+          "PRODUCTO"
+        ],
+        "parameters": [
+          {
+            "name": "idProveedor",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PRODUCTO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PRODUCTO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PRODUCTO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/PRODUCTO/Buscar_producto_por_id": {
+      "get": {
+        "tags": [
+          "PRODUCTO"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PRODUCTO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PRODUCTO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PRODUCTO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/PRODUCTO/Insertar_producto": {
+      "post": {
+        "tags": [
+          "PRODUCTO"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PRODUCTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PRODUCTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PRODUCTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/PRODUCTO/Actualizar_producto": {
+      "put": {
+        "tags": [
+          "PRODUCTO"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PRODUCTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PRODUCTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PRODUCTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/PROVEEDORES/Listar_proveedores": {
+      "get": {
+        "tags": [
+          "PROVEEDORES"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PROVEEDORES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PROVEEDORES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PROVEEDORES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/PROVEEDORES/Filtrar_proveedores_por_ruc": {
+      "get": {
+        "tags": [
+          "PROVEEDORES"
+        ],
+        "parameters": [
+          {
+            "name": "ruc",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PROVEEDORES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PROVEEDORES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PROVEEDORES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/PROVEEDORES/Buscar_proveedor_por_id": {
+      "get": {
+        "tags": [
+          "PROVEEDORES"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PROVEEDORES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PROVEEDORES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_PROVEEDORES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/PROVEEDORES/Insertar_proveedor": {
+      "post": {
+        "tags": [
+          "PROVEEDORES"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PROVEEDORES"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PROVEEDORES"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PROVEEDORES"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/PROVEEDORES/Actualizar_proveedor": {
+      "put": {
+        "tags": [
+          "PROVEEDORES"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PROVEEDORES"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PROVEEDORES"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_PROVEEDORES"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Puesto/Listar_Puesto": {
+      "get": {
+        "tags": [
+          "Puesto"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Puesto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Puesto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Puesto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Puesto/Filtrar_Puesto": {
+      "get": {
+        "tags": [
+          "Puesto"
+        ],
+        "parameters": [
+          {
+            "name": "Nombre",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Puesto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Puesto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Puesto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Puesto/Insertar_Puesto": {
+      "post": {
+        "tags": [
+          "Puesto"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Puesto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Puesto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Puesto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Puesto/Actualizar_Puesto": {
+      "put": {
+        "tags": [
+          "Puesto"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Puesto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Puesto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_Puesto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Puesto/Buscar_puesto_por_id": {
+      "get": {
+        "tags": [
+          "Puesto"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Puesto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Puesto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_Puesto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ROLES/Listar_roles": {
+      "get": {
+        "tags": [
+          "ROLES"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ROLES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ROLES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ROLES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ROLES/Filtrar_roles": {
+      "get": {
+        "tags": [
+          "ROLES"
+        ],
+        "parameters": [
+          {
+            "name": "nombre",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ROLES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ROLES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ROLES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ROLES/insertarRol": {
+      "post": {
+        "tags": [
+          "ROLES"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ROLES"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ROLES"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ROLES"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ROLES/actualizarRol": {
+      "put": {
+        "tags": [
+          "ROLES"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ROLES"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ROLES"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_ROLES"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ROLES/Buscar_rol_por_id": {
+      "get": {
+        "tags": [
+          "ROLES"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ROLES"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ROLES"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_ROLES"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/TIPO_CATALOGO/Listar_tipo_catalogo": {
+      "get": {
+        "tags": [
+          "TIPO_CATALOGO"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_TIPO_CATALOGO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_TIPO_CATALOGO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_TIPO_CATALOGO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/TIPO_CATALOGO/Filtrar_tipo_catalogo": {
+      "get": {
+        "tags": [
+          "TIPO_CATALOGO"
+        ],
+        "parameters": [
+          {
+            "name": "nombre",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_TIPO_CATALOGO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_TIPO_CATALOGO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_TIPO_CATALOGO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/TIPO_CATALOGO/insertar_tipo_catalogo": {
+      "post": {
+        "tags": [
+          "TIPO_CATALOGO"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_TIPO_CATALOGO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_TIPO_CATALOGO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_TIPO_CATALOGO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/TIPO_CATALOGO/actualizar_tipo_catalogo": {
+      "put": {
+        "tags": [
+          "TIPO_CATALOGO"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_TIPO_CATALOGO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_TIPO_CATALOGO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_TIPO_CATALOGO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/TIPO_CATALOGO/Buscar_tipo_catalogo_por_id": {
+      "get": {
+        "tags": [
+          "TIPO_CATALOGO"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_TIPO_CATALOGO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_TIPO_CATALOGO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_TIPO_CATALOGO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/USUARIOS/Insertar_Usuario": {
+      "post": {
+        "tags": [
+          "USUARIOS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_USUARIOS"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_USUARIOS"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_USUARIOS"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/USUARIOS/Actualizar_Usuario": {
+      "put": {
+        "tags": [
+          "USUARIOS"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_USUARIOS"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_USUARIOS"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AM_USUARIOS"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/USUARIOS/Listar_Usuarios": {
+      "get": {
+        "tags": [
+          "USUARIOS"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_USUARIOS"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_USUARIOS"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_USUARIOS"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/USUARIOS/Filtrar_Usuario": {
+      "get": {
+        "tags": [
+          "USUARIOS"
+        ],
+        "parameters": [
+          {
+            "name": "usuario",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_USUARIOS"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_USUARIOS"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_USUARIOS"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/USUARIOS/Buscar_Usuario_por_Id": {
+      "get": {
+        "tags": [
+          "USUARIOS"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_USUARIOS"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_USUARIOS"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CE_USUARIOS"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/WeatherForecast": {
+      "get": {
+        "tags": [
+          "WeatherForecast"
+        ],
+        "operationId": "GetWeatherForecast",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AM_ACTIVOS_ASIGNADOS": {
+        "type": "object",
+        "properties": {
+          "id_ActivoAsignado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "tipo_Activo": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Entrega": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "codigo_Interno": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Asignacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Devolucion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_CATALOGO": {
+        "type": "object",
+        "properties": {
+          "id_Catalogo": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Tipo_Catalogo": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activo": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_CONTRATO": {
+        "type": "object",
+        "properties": {
+          "id_Contrato": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Puesto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "tipo_Contrato": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_Inicio": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Fin": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_Contacto": {
+        "type": "object",
+        "properties": {
+          "id_Contacto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "tipo_Contacto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "contacto": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_DATOS_PERSONALES": {
+        "type": "object",
+        "properties": {
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "genero": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "primer_Nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "segundo_Nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "primer_Apellido": {
+            "type": "string",
+            "nullable": true
+          },
+          "segundo_Apellido": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Nacimiento": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "tipo_DNI": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "dni": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_Departamento": {
+        "type": "object",
+        "properties": {
+          "id_Departamento": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "descripcion": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_Direccion": {
+        "type": "object",
+        "properties": {
+          "id_Direccion": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "calle": {
+            "type": "string",
+            "nullable": true
+          },
+          "ciudad": {
+            "type": "string",
+            "nullable": true
+          },
+          "codigo_Postal": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_ENTREGA_ACTIVO": {
+        "type": "object",
+        "properties": {
+          "id_Entrega": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "observaciones": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Entrega": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_ENTREGA_ITEM": {
+        "type": "object",
+        "properties": {
+          "id_Item": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Entrega": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Inventario": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "cantidad": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_ESTADOS": {
+        "type": "object",
+        "properties": {
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "estado": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activo": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_GESTIONES_PERSONALES": {
+        "type": "object",
+        "properties": {
+          "id_Gestion": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_Ingreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dias_Vacaciones": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "permisos": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_PRODUCTO": {
+        "type": "object",
+        "properties": {
+          "id_Producto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Proveedor": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "detalle": {
+            "type": "string",
+            "nullable": true
+          },
+          "codigo_Producto": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_Marca": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Tipo_Producto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_Ingreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "cantidad_Inicial": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_vence": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_PROVEEDORES": {
+        "type": "object",
+        "properties": {
+          "id_Proveedor": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Contacto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Direccion": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ruc": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_Puesto": {
+        "type": "object",
+        "properties": {
+          "id_Puesto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "descripcion": {
+            "type": "string",
+            "nullable": true
+          },
+          "salario": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Departamento": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_ROLES": {
+        "type": "object",
+        "properties": {
+          "id_Rol": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "descripción": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_TIPO_CATALOGO": {
+        "type": "object",
+        "properties": {
+          "id_Tipo_Catalogo": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activo": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AM_USUARIOS": {
+        "type": "object",
+        "properties": {
+          "id_Usuario": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "usuario": {
+            "type": "string",
+            "nullable": true
+          },
+          "contrasena": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Rol": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_ACTIVOS_ASIGNADOS": {
+        "type": "object",
+        "properties": {
+          "id_ActivoAsignado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Entrega": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "tipo_Activo": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "codigo_Interno": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Asignacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Devolucion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_CATALOGO": {
+        "type": "object",
+        "properties": {
+          "id_Catalogo": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Tipo_Catalogo": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activo": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_CONTRATO": {
+        "type": "object",
+        "properties": {
+          "id_Contrato": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Puesto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "tipo_Contrato": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_Inicio": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Fin": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_Contacto": {
+        "type": "object",
+        "properties": {
+          "id_Contacto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "tipo_Contacto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "contacto": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_DATOS_PERSONALES": {
+        "type": "object",
+        "properties": {
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "genero": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "primer_Nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "segundo_Nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "primer_Apellido": {
+            "type": "string",
+            "nullable": true
+          },
+          "segundo_Apellido": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Nacimiento": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "tipo_DNI": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "dni": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_Departamento": {
+        "type": "object",
+        "properties": {
+          "id_Departamento": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "descripcion": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_Direccion": {
+        "type": "object",
+        "properties": {
+          "id_Direccion": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "calle": {
+            "type": "string",
+            "nullable": true
+          },
+          "ciudad": {
+            "type": "string",
+            "nullable": true
+          },
+          "codigo_Postal": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_ENTREGA_ACTIVO": {
+        "type": "object",
+        "properties": {
+          "id_Entrega": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "observaciones": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Entrega": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_ENTREGA_ITEM": {
+        "type": "object",
+        "properties": {
+          "id_Item": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Entrega": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Inventario": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "cantidad": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_ESTADO": {
+        "type": "object",
+        "properties": {
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "estado": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activo": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_GESTIONES_PERSONALES": {
+        "type": "object",
+        "properties": {
+          "id_Gestion": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_Ingreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dias_Vacaciones": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "permisos": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_INVENTARIO": {
+        "type": "object",
+        "properties": {
+          "id_Inventario": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Producto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "cantidad": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_Vencimiento": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Ingreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_PRODUCTO": {
+        "type": "object",
+        "properties": {
+          "id_Producto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Proveedor": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "detalle": {
+            "type": "string",
+            "nullable": true
+          },
+          "codigo_Producto": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_Marca": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Tipo_Producto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_Ingreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "cantidad_Inicial": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_vence": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_PROVEEDORES": {
+        "type": "object",
+        "properties": {
+          "id_Proveedor": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Contacto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Direccion": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ruc": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_Puesto": {
+        "type": "object",
+        "properties": {
+          "id_Puesto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "descripcion": {
+            "type": "string",
+            "nullable": true
+          },
+          "salario": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Departamento": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_ROLES": {
+        "type": "object",
+        "properties": {
+          "id_Rol": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "descripción": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_TIPO_CATALOGO": {
+        "type": "object",
+        "properties": {
+          "id_Tipo_Catalogo": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "activo": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CE_USUARIOS": {
+        "type": "object",
+        "properties": {
+          "id_Usuario": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "usuario": {
+            "type": "string",
+            "nullable": true
+          },
+          "contrasena": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Rol": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fecha_Creacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "fecha_Modificacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UsuarioDTO": {
+        "type": "object",
+        "properties": {
+          "id_Persona": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "usuario": {
+            "type": "string",
+            "nullable": true
+          },
+          "contrasena": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_rol": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "rol": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_Estado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Creador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_Modificador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "WeatherForecast": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "temperatureC": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "temperatureF": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "summary": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+USE Registro_De_Empleado_MyPC
+
+CREATE NONCLUSTERED INDEX IDX_Tbl_Datos_Personales_PrimerNombre
+ON Tbl_Datos_Personales (Primer_Nombre);
+GO

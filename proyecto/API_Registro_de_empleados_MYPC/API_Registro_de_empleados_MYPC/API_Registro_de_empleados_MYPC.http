@@ -1,0 +1,6 @@
+@API_Registro_de_empleados_MYPC_HostAddress = http://localhost:5121
+
+GET {{API_Registro_de_empleados_MYPC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
