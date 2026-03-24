@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CAPA_NEGOCIO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c489f3ab6f65a9303a8ca50b0eea1da184246a2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+15cd8bf86b95b104089f5703e0a93e98c44d0115")]
 [assembly: System.Reflection.AssemblyProductAttribute("CAPA_NEGOCIO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CAPA_NEGOCIO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
